@@ -1,16 +1,16 @@
 module github.com/gin-gonic/gin
 
-go 1.20
+go 1.23
 
 require (
 	github.com/bytedance/sonic v1.9.1
-	github.com/gin-contrib/sse v0.1.0
+	github.com/gin-contrib/sse v1.1.1
 	github.com/go-playground/validator/v10 v10.14.0
 	github.com/goccy/go-json v0.10.2
 	github.com/json-iterator/go v1.1.12
 	github.com/mattn/go-isatty v0.0.19
 	github.com/pelletier/go-toml/v2 v2.0.8
-	github.com/stretchr/testify v1.8.3
+	github.com/stretchr/testify v1.11.1
 	github.com/ugorji/go/codec v1.2.11
 	golang.org/x/net v0.10.0
 	google.golang.org/protobuf v1.30.0
